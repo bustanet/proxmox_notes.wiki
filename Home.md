@@ -1,12 +1,14 @@
 Welcome to the proxmox_notes wiki!
 
-Provisioning new machines from template
+Provisioning new machines from a template
 
 Update
 
-- Update Hostname
+### Update Hostname
 
-```sudo vi/etc/hostname```
+- ```sudo vi /etc/hostname```
+- ```sudo hostname <hostname>```
+- Logout and log back into terminal
 
 ### Configure IP<sup>[1](#References)</sup>
 
