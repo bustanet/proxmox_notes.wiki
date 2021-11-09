@@ -13,12 +13,15 @@ Update
 ### Configure IP<sup>[1](#References)</sup>
 
 - ```sudo vi /etc/netplan/99_config.yaml```
-- ```network:
-  version: 2
-  renderer: networkd
-  ethernets:
-    enp3s0:
-      dhcp4: true ```
+- ```
+  network:
+    version: 2
+    renderer: networked
+    ethernet:
+      enp3s0:
+        dhcp4: true 
+```
+
 - ``` sudo netplan apply ```
 
 ### Fix vim
