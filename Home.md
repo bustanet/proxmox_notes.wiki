@@ -17,9 +17,9 @@ sudo vi /etc/netplan/99_config.yaml
 ```
   network:
     version: 2
-    renderer: networked
-    ethernet:
-      enp3s0:
+    renderer: networkd
+    ethernets:
+      ens18:
         dhcp4: true 
 ```
 
